@@ -6,6 +6,14 @@ COKEMV 係一款 Android 影音播放器。登入你嘅 COKEMV 媒體庫，就�
 
 **Android 7.0 或以上 · ARM64 · 繁體中文 / 简体中文 / English**
 
+## App 畫面
+
+| 設定 | 播放控制 | 會員管理 |
+|:---:|:---:|:---:|
+| ![設定示意圖](images/settings.png) | ![播放控制示意圖](images/playback.png) | ![會員管理實機截圖](images/accounts.png) |
+
+撳圖可以放大。設定同播放控制係按 1.06 介面繪製嘅示意圖。會員管理用 1.05 實機截圖，帳號同人數已換成示範資料。
+
 ## 安裝同更新
 
 1. 喺 GitHub Releases 嘅 **Assets** 下載 `COKEMV-1.06-arm64.apk`。已經裝咗同一簽章嘅舊版，可以直接覆蓋安裝。

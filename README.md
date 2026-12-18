@@ -6,13 +6,30 @@ COKEMV 係一款 Android 影音播放器。登入你嘅 COKEMV 媒體庫，就�
 
 **Android 7.0 或以上 · ARM64 · 繁體中文 / 简体中文 / English**
 
+[下載最新版本](https://github.com/cokemvapp/COKEMV-Android/releases/latest) · [更新紀錄](CHANGELOG.md)
+
 ## App 畫面
+
+以下五張都係 Android 實機截圖，撳圖可以放大。
+
+| 首頁輪播 | 電視劇片庫 | 劇集詳情 |
+|:---:|:---:|:---:|
+| ![首頁推薦電影同簡介](images/home.jpg) | ![按劇名、年份搜尋同排序](images/library.jpg) | ![劇集評分、播放、預告同下載](images/detail.jpg) |
+
+| 最新入庫及推薦 | 追更日曆同續播進度 |
+|:---:|:---:|
+| ![最新入庫同今日更新嘅劇集](images/updates.jpg) | ![追更、收藏同播出日程](images/calendar.jpg) |
+
+<details>
+<summary>更多畫面 · 設定、播放控制同會員管理</summary>
 
 | 設定 | 播放控制 | 會員管理 |
 |:---:|:---:|:---:|
 | ![設定示意圖](images/settings.png) | ![播放控制示意圖](images/playback.png) | ![會員管理實機截圖](images/accounts.png) |
 
 撳圖可以放大。設定同播放控制係按 1.06 介面繪製嘅示意圖。會員管理用 1.05 實機截圖，帳號同人數已換成示範資料。
+
+</details>
 
 ## 安裝同更新
 
